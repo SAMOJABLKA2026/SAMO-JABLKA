@@ -1,0 +1,20 @@
+SAMO JABŁKA — pliki do instalacji jako aplikacja na telefonie
+
+Zawartość:
+- index.html — dotychczasowa aplikacja z dodanym odwołaniem do manifestu PWA
+- manifest.webmanifest — nazwa, ikony, adres startowy i tryb standalone
+- icons/icon-192.png oraz icons/icon-512.png — ikony utworzone z dotychczasowej ikony aplikacji
+
+WGRANIE NA GITHUB PAGES:
+1. Otwórz repozytorium SAMO-JABLKA na GitHub.
+2. W katalogu głównym repozytorium (tym samym, w którym jest obecny index.html) zastąp index.html plikiem z tego pakietu.
+3. Dodaj manifest.webmanifest do tego samego katalogu głównego.
+4. Dodaj folder icons z oboma plikami PNG.
+5. Zapisz/Commit zmiany. Nie usuwaj pozostałych plików repozytorium.
+6. Po opublikowaniu zmian otwórz stronę aplikacji w Chrome i zainstaluj ją ponownie z menu przeglądarki.
+
+WAŻNE:
+- Nie zmieniano logowania, konfiguracji Supabase, funkcji aplikacji ani sposobu synchronizacji.
+- Nie dodano service workera, aby nie wprowadzać buforowania starej wersji; service worker nie jest wymagany do instalacji PWA w aktualnych kryteriach Chromium.
+- Tryb standalone usuwa pasek adresu przy uruchomieniu zainstalowanej aplikacji. Samo otwarcie linku w Chrome nadal pokaże pasek przeglądarki.
+- Instalację należy wykonać osobno na każdym telefonie.
